@@ -1,7 +1,9 @@
 amount = 0
 penalty = 0
 
+####WHILE LOOP###
 #Keep looping as long as the number is less than or equal to 20
+
 while amount < 20:
     amount = float(input("\nWhat is your amount: "))
 
@@ -14,8 +16,11 @@ total = amount + penalty
 
 print(f"\nYour amount is: ${total:.2f} ")
 
-#Range tryout
+###FOR LOOP###
+#And nested loop
+
 print()
+
 for i in range (5):
     print(f"{i}", end = "")
 
